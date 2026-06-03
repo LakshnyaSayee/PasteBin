@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #0d1117;
+  --bg-secondary: #161b22;
+  --bg-tertiary: #21262d;
+  --border: #30363d;
+  --text-primary: #e6edf3;
+  --text-secondary: #8b949e;
+  --accent: #3fb950;
+  --accent-dim: #238636;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+/* Prism.js override — dark code blocks */
+pre[class*="language-"],
+code[class*="language-"] {
+  font-family: 'JetBrains Mono', Menlo, Monaco, Consolas, monospace;
+  font-size: 0.875rem;
+  line-height: 1.7;
+  background: var(--bg-secondary) !important;
+  color: #c9d1d9 !important;
+  border-radius: 0;
+  margin: 0;
+  padding: 0;
+  text-shadow: none !important;
+}
+
+pre[class*="language-"] {
+  overflow-x: auto;
+  padding: 1.5rem !important;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+  color: #8b949e;
+}
+
+.token.punctuation { color: #c9d1d9; }
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.deleted { color: #79c0ff; }
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted { color: #a5d6ff; }
+.token.operator,
+.token.entity,
+.token.url { color: #d2a8ff; }
+.token.atrule,
+.token.attr-value,
+.token.keyword { color: #ff7b72; }
+.token.function,
+.token.class-name { color: #d2a8ff; }
+.token.regex,
+.token.important,
+.token.variable { color: #ffa657; }
+
+.line-numbers .line-numbers-rows {
+  border-right: 1px solid var(--border);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: var(--bg-primary); }
+::-webkit-scrollbar-thumb { background: var(--bg-tertiary); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: var(--border); }
